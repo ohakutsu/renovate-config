@@ -19,6 +19,10 @@
       "rangeStrategy": "bump"
     },
     {
+      "matchPackageNames": ["ohakutsu/**", "@ohakutsu/**"],
+      "minimumReleaseAge": "0 days"
+    },
+    {
       "groupName": "GitHub Pages actions",
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["actions/deploy-pages", "actions/upload-pages-artifact"]
