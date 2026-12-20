@@ -17,4 +17,4 @@ defaults:
 
 jobs:
   shared-checks:
-    uses: ohakutsu/shared-checks/.github/workflows/reusable-shared-checks.yml@287c784a22c9d026cbd49b28ebf2d2cac5365cefd9e03bde35884f4c15b590d1 # main
+    uses: ohakutsu/shared-checks/.github/workflows/reusable-shared-checks.yml@d32a901f1f2bb4a6e6b766fec758efce7d5febf1ed7c880adf451ecd66519f37 # main
