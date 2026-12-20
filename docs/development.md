@@ -8,10 +8,17 @@
 
 ## 検証
 
-変更したら、`renovate-config-validator` で検証する。ファイル名が `renovate.json` 以外だと Renovate 本体の設定（global config）として検証されるので、`renovate.json` という名前にコピーしてから検証する。
+ツールは [mise](https://mise.jdx.dev/) で入れる。
 
 ```sh
-tmp=$(mktemp -d)
-cp default.json "$tmp/renovate.json"
-(cd "$tmp" && npx --package renovate -- renovate-config-validator --strict)
+mise install
 ```
+
+変更したら、format と lint をかける。CI（`.github/workflows/lint.yml`）でも `mise run lint` を実行する。
+
+```sh
+mise run format  # oxfmt で整形する
+mise run lint    # oxfmt --check と renovate-config-validator で検証する
+```
+
+`renovate-config-validator` は、ファイル名が `renovate.json` 以外だと Renovate 本体の設定（global config）として検証する。`--no-global` を付けて、preset をリポジトリの設定として検証する。
