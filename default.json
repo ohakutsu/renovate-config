@@ -26,6 +26,10 @@
       "groupName": "GitHub Pages actions",
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["actions/deploy-pages", "actions/upload-pages-artifact"]
+    },
+    {
+      "matchDepNames": ["regal"],
+      "allowedVersions": "!/^v?2\\.2\\.[23]$/"
     }
   ]
 }
