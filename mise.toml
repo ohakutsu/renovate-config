@@ -1,6 +1,6 @@
 [tools]
 node = "26.15.1"
-"npm:oxfmt" = "0.83.0"
+"npm:oxfmt" = "0.84.0"
 "npm:renovate" = { version = "45.49.0", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 
 [tasks.format]
